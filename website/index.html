@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kumbhar No Rotlo (કુંભાર નો રોટલો) — New Ranip, Ahmedabad</title>
+  <meta
+    name="description"
+    content="Kumbhar No Rotlo (કુંભાર નો રોટલો) — માટીની મહેક - ધરતીનો સ્વાદ. Gujarati menu and ₹150 Unlimited Thali in New Ranip, Ahmedabad."
+  />
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Noto+Serif+Gujarati:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Strip -->
+  <div class="top-strip" role="region" aria-label="Restaurant highlights">
+    <div class="container top-strip-inner">
+      <span class="top-strip-pill">
+        <span class="dot-gold" aria-hidden="true"></span>
+        દરેક વાનગી શુદ્ધ સીંગતેલમાં બનાવવામાં આવે છે • Prepared in Pure Groundnut Oil
+      </span>
+      <span class="top-strip-links">
+        <a href="tel:+917041297445" class="strip-link" id="top-call-link">
+          📞 7041297445
+        </a>
+        <span aria-hidden="true">|</span>
+        <a href="https://wa.me/918780861608" target="_blank" rel="noopener noreferrer" class="strip-link" id="top-wa-link">
+          WhatsApp: 8780861608
+        </a>
+      </span>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" aria-label="Kumbhar No Rotlo Home">
+        <div class="brand-logo-frame">
+          <img
+            src="assets/images/logo.jpeg"
+            alt="Kumbhar No Rotlo Official Logo"
+            class="brand-logo-img"
+            width="56"
+            height="56"
+          />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title-gu">કુંભાર નો રોટલો</span>
+          <span class="brand-title-en">Kumbhar No Rotlo</span>
+        </div>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#unlimited-thali" class="nav-link">₹150 Thali</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#catering" class="nav-link">Catering</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="cart-trigger-btn"
+          id="header-cart-btn"
+          aria-label="Open shopping cart"
+          aria-controls="cart-drawer"
+          aria-expanded="false"
+        >
+          <span class="cart-icon" aria-hidden="true">🛒</span>
+          <span class="cart-btn-label">Order Cart</span>
+          <span class="cart-badge" id="header-cart-count">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-controls="mobile-nav-drawer"
+          aria-expanded="false"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-nav-backdrop" id="mobile-nav-backdrop" hidden></div>
+  <aside class="mobile-nav-drawer" id="mobile-nav-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-nav-header">
+      <div class="brand-link">
+        <div class="brand-logo-frame brand-logo-sm">
+          <img src="assets/images/logo.jpeg" alt="Kumbhar No Rotlo Logo" class="brand-logo-img" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-title-gu">કુંભાર નો રોટલો</span>
+          <span class="brand-title-en">Kumbhar No Rotlo</span>
+        </div>
+      </div>
+      <button type="button" class="icon-close-btn" id="mobile-nav-close" aria-label="Close mobile menu">✕</button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#home" class="mobile-nav-link">Home • મુખ્ય પૃષ્ઠ</a>
+      <a href="#unlimited-thali" class="mobile-nav-link">₹150 Unlimited Thali • અનલિમિટેડ થાળી</a>
+      <a href="#menu" class="mobile-nav-link">Full Menu • વ્યક્તિગત પસંદગીનું મેનુ</a>
+      <a href="#gallery" class="mobile-nav-link">Food Gallery • ફોટો ગેલેરી</a>
+      <a href="#about" class="mobile-nav-link">About Us • અમારા વિશે</a>
+      <a href="#catering" class="mobile-nav-link">Corporate &amp; Party Catering</a>
+      <a href="#contact" class="mobile-nav-link">Location &amp; Contact • સરનામું</a>
+    </nav>
+    <div class="mobile-nav-footer">
+      <a href="tel:+917041297445" class="btn btn-outline btn-full">📞 Call 7041297445</a>
+      <a href="https://wa.me/918780861608" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-full">
+        💬 Order on WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="hero-pattern-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-brand-lockup">
+            <div class="hero-logo-ring">
+              <img
+                src="assets/images/logo.jpeg"
+                alt="Kumbhar No Rotlo Official Logo"
+                class="hero-logo-img"
+              />
+            </div>
+            <div>
+              <p class="hero-location-pill">📍 New Ranip, Ahmedabad</p>
+              <h1 class="hero-title">
+                <span class="gu-display">કુંભાર નો રોટલો</span>
+                <span class="en-display">Kumbhar No Rotlo</span>
+              </h1>
+              <p class="hero-tagline">માટીની મહેક - ધરતીનો સ્વાદ</p>
+              <p class="hero-tagline-en">Fragrance of Clay • Taste of the Earth</p>
+            </div>
+          </div>
+
+          <p class="hero-welcome">
+            Welcome to <strong>Kumbhar No Rotlo</strong> in New Ranip, Ahmedabad. Explore the Gujarati menu, including rotla, traditional meal selections and the ₹150 Unlimited Gujarati Thali.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#menu" class="btn btn-primary btn-lg" id="hero-explore-menu-btn">
+              Explore Our Menu
+            </a>
+            <a
+              href="https://wa.me/918780861608?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%20Kumbhar%20No%20Rotlo%2C%20I%20would%20like%20to%20place%20an%20order."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-lg"
+              id="hero-whatsapp-btn"
+            >
+              Order on WhatsApp
+            </a>
+            <a href="#unlimited-thali" class="btn btn-gold btn-lg" id="hero-thali-btn">
+              ₹150 Unlimited Thali
+            </a>
+          </div>
+
+          <div class="hero-trust-bar">
+            <div class="trust-chip">
+              <span class="trust-icon" aria-hidden="true">🏺</span>
+              <span>Traditional Earthenware</span>
+            </div>
+            <div class="trust-chip">
+              <span class="trust-icon" aria-hidden="true">🥜</span>
+              <span>શુદ્ધ સીંગતેલ (Pure Groundnut Oil)</span>
+            </div>
+            <div class="trust-chip">
+              <span class="trust-icon" aria-hidden="true">🍛</span>
+              <span>₹150/- Unlimited Thali</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-card">
+            <img
+              src="assets/images/clay-thali-overhead.jpeg"
+              alt="Gujarati food served in an earthen platter"
+              class="hero-main-photo"
+            />
+            <div class="hero-photo-caption">
+              <span class="caption-badge">Kumbhar No Rotlo</span>
+              <p>માટીની થાળીમાં ગુજરાતી ભોજન</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Highlights (Taken Strictly from Actual Menu) -->
+    <section class="popular-section" aria-labelledby="popular-heading">
+      <div class="container">
+        <div class="section-header-inline">
+          <div>
+            <span class="section-eyebrow">મેનુની ખાસ વાનગીઓ • From Our Menu</span>
+            <h2 id="popular-heading" class="section-title">Menu Highlights</h2>
+          </div>
+          <a href="#menu" class="text-link-arrow">View All 17 Menu Items →</a>
+        </div>
+        <div class="popular-grid" id="popular-menu-grid">
+          <!-- Populated dynamically from verified MENU_ITEMS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ₹150 Unlimited Thali Highlight Section -->
+    <section id="unlimited-thali" class="thali-section">
+      <div class="container">
+        <div class="thali-showcase-card">
+          <div class="thali-poster-col">
+            <div class="thali-poster-frame">
+              <img
+                src="assets/images/thali-poster.jpeg"
+                alt="₹150 Unlimited Gujarati Thali official promotional poster"
+                class="thali-poster-img"
+                data-lightbox-src="assets/images/thali-poster.jpeg"
+                data-lightbox-title="₹150/- UNLIMITED ગુજરાતી થાળીમાં"
+                style="cursor: pointer;"
+              />
+            </div>
+            <div class="thali-real-photo-inset">
+              <img
+                src="assets/images/gujarati-thali-platter.jpeg"
+                alt="Gujarati food served in an earthen platter"
+                class="thali-inset-img"
+              />
+              <span>Gujarati Thali</span>
+              <button
+                type="button"
+                class="zoom-poster-btn"
+                data-lightbox-src="assets/images/thali-poster.jpeg"
+                data-lightbox-title="₹150/- UNLIMITED ગુજરાતી થાળીમાં"
+              >
+                🔍 View Full Poster
+              </button>
+            </div>
+          </div>
+
+          <div class="thali-details-col">
+            <div class="thali-price-ribbon">
+              <span class="thali-price-amount">₹150/-</span>
+              <span class="thali-price-label">UNLIMITED</span>
+            </div>
+
+            <h2 class="thali-heading">
+              <span class="gu-heading">ગુજરાતી થાળીમાં:</span>
+              <span class="en-heading">Unlimited Gujarati Thali</span>
+            </h2>
+
+            <p class="thali-intro">
+              The ₹150 thali includes the items shown on the restaurant's promotional menu:
+            </p>
+
+            <ul class="thali-components-grid" id="thali-components-list">
+              <!-- Populated from verified UNLIMITED_THALI.components -->
+            </ul>
+
+            <div class="thali-order-box">
+              <div class="thali-order-info">
+                <strong>Order ₹150 Unlimited Gujarati Thali</strong>
+                <span>Add directly to your WhatsApp order cart</span>
+              </div>
+              <div class="thali-order-actions" id="thali-cart-controls">
+                <!-- Populated dynamically with Add / Stepper controls -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Actual Restaurant Menu Section -->
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">અસલ મેનુ • Single Source of Truth</span>
+          <h2 class="section-title">વ્યક્તિગત પસંદગીનું મેનુ <span class="title-sub">(À La Carte Menu)</span></h2>
+          <p class="section-subtitle">
+            Every item, price, and availability timing below matches our official restaurant menu card.
+          </p>
+          <div class="menu-meta-actions">
+            <span class="groundnut-oil-badge">
+              ✨ દરેક વાનગી શુદ્ધ સીંગતેલમાં બનાવવામાં આવે છે.
+            </span>
+            <button
+              type="button"
+              class="btn btn-outline btn-sm"
+              id="view-original-menu-btn"
+              data-lightbox-src="assets/images/menu-original.jpeg"
+              data-lightbox-title="Kumbhar No Rotlo — Official Printed Menu Card"
+            >
+              📜 View Original Menu Photo
+            </button>
+          </div>
+        </div>
+
+        <!-- Menu Controls: Search & Filters -->
+        <div class="menu-controls-bar">
+          <div class="category-tabs" id="menu-category-tabs" role="tablist" aria-label="Menu categories">
+            <!-- Populated dynamically -->
+          </div>
+
+          <div class="menu-secondary-filters">
+            <div class="timing-filter-group" role="group" aria-label="Filter by serving time">
+              <button type="button" class="timing-pill active" data-timing="all">All Timings</button>
+              <button type="button" class="timing-pill" data-timing="afternoon">બપોરે • Afternoon</button>
+              <button type="button" class="timing-pill" data-timing="evening">સાંજે • Evening</button>
+            </div>
+
+            <div class="search-input-wrap">
+              <span class="search-icon" aria-hidden="true">🔎</span>
+              <input
+                type="search"
+                id="menu-search-input"
+                class="menu-search-input"
+                placeholder="Search rotlo, shaak, chaas, રોટલો..."
+                aria-label="Search menu items"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Menu Grid -->
+        <div class="menu-grid" id="full-menu-grid">
+          <!-- Populated dynamically from MENU_ITEMS -->
+        </div>
+
+        <div class="menu-empty-state" id="menu-empty-state" hidden>
+          <p>No menu items match your current filter or search.</p>
+          <button type="button" class="btn btn-outline btn-sm" id="reset-menu-filters-btn">
+            Reset Filters
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authentic Food Gallery Section -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">અસલ ફોટો ગેલેરી • Authentic Owner Photographs</span>
+          <h2 class="section-title">માટીના વાસણમાં પીરસાતો અસલ સ્વાદ</h2>
+          <p class="section-subtitle">
+            Owner-provided food photographs. Select a photo to view it larger.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="food-gallery-grid">
+          <!-- Populated dynamically from GALLERY_PHOTOS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Craft Section -->
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-visual-stack">
+          <div class="about-photo-primary">
+            <img
+              src="assets/images/clay-thali-overhead.jpeg"
+              alt="Gujarati food served in an earthen platter"
+              class="about-img"
+            />
+          </div>
+          <div class="about-photo-secondary">
+            <img
+              src="assets/images/pickles-platter.jpeg"
+              alt="Gujarati dishes served in earthen bowls"
+              class="about-img"
+            />
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">અમારી ઓળખ • About Kumbhar No Rotlo</span>
+          <h2 class="section-title">માટીની મહેક - ધરતીનો સ્વાદ</h2>
+          <p class="about-lead">
+            <strong>Kumbhar No Rotlo</strong> is located in New Ranip, Ahmedabad. Its menu brings together Gujarati rotla and traditional meal selections.
+          </p>
+          <p class="about-text">
+            The printed menu lists bajra, jowar, makai, ragi and multigrain rotla, along with Dal-Bhaat (afternoon) and Kadhi-Khichdi (evening). It also notes that every dish is prepared in pure groundnut oil.
+          </p>
+
+          <div class="about-highlights">
+            <div class="about-highlight-card">
+              <h3>શુદ્ધ સીંગતેલ</h3>
+              <p>As noted on the restaurant's printed menu.</p>
+            </div>
+            <div class="about-highlight-card">
+              <h3>રોટલાના વિવિધ વિકલ્પો</h3>
+              <p>Bajra, jowar, makai, ragi and multigrain rotla are listed on the menu.</p>
+            </div>
+            <div class="about-highlight-card">
+              <h3>માટીના વાસણ</h3>
+              <p>See the owner-provided food photographs in the gallery.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Corporate, Party & Catering Orders Section -->
+    <section id="catering" class="catering-section">
+      <div class="container catering-grid">
+        <div class="catering-info">
+          <span class="section-eyebrow">ઓર્ડર સેવા • Bulk &amp; Event Orders</span>
+          <h2 class="section-title">Corporate, Party &amp; Catering Orders</h2>
+          <p class="catering-gu-banner">
+            કોર્પોરેટ ઓર્ડર, પાર્ટી ઓર્ડર અને કેટેરીંગના ઓર્ડર પણ લેવામાં આવે છે.
+          </p>
+          <p class="catering-desc">
+            Planning an office lunch, family celebration, get-together, or traditional Gujarati feast in Ahmedabad? Send us your enquiry directly on WhatsApp or call us to discuss your menu and guest count.
+          </p>
+          <div class="catering-types">
+            <div class="catering-type-pill">🏢 Corporate Orders</div>
+            <div class="catering-type-pill">🎉 Party Orders</div>
+            <div class="catering-type-pill">🍽️ Catering Orders</div>
+          </div>
+          <div class="catering-direct-links">
+            <a href="tel:+917041297445" class="btn btn-outline">📞 Call 7041297445</a>
+            <a href="https://wa.me/918780861608" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              💬 WhatsApp 8780861608
+            </a>
+          </div>
+        </div>
+
+        <form class="catering-form-card" id="catering-enquiry-form" novalidate>
+          <h3>Send Catering / Bulk Order Enquiry</h3>
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="catering-type">Order Type *</label>
+              <select id="catering-type" name="orderType" required>
+                <option value="Corporate Order">Corporate Order (કોર્પોરેટ ઓર્ડર)</option>
+                <option value="Party Order">Party Order (પાર્ટી ઓર્ડર)</option>
+                <option value="Catering Order">Catering Order (કેટેરીંગ ઓર્ડર)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="catering-guests">Approx. Guests / Plates</label>
+              <input type="text" id="catering-guests" name="guests" placeholder="e.g., 30 people" />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="catering-name">Your Name *</label>
+              <input type="text" id="catering-name" name="name" placeholder="Enter your name" required />
+            </div>
+            <div class="form-field">
+              <label for="catering-phone">Mobile Number *</label>
+              <input type="tel" id="catering-phone" name="phone" placeholder="10-digit mobile number" required />
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="catering-notes">Event Date / Preferred Dishes / Notes</label>
+            <textarea
+              id="catering-notes"
+              name="notes"
+              rows="3"
+              placeholder="Share preferred date, Unlimited Thali or Rotla items, pickup/venue details..."
+            ></textarea>
+          </div>
+
+          <p class="form-error-msg" id="catering-form-error" role="alert" hidden></p>
+
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Enquiry on WhatsApp →
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-eyebrow">સંપર્ક અને સરનામું • Visit or Order</span>
+          <h2 class="section-title">Location &amp; Contact Us</h2>
+          <p class="section-subtitle">
+            Visit us in New Ranip, Ahmedabad, or reach out directly via WhatsApp or phone.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon-wrap" aria-hidden="true">📍</div>
+            <h3>Restaurant Address</h3>
+            <p class="contact-address-en">
+              101, First Floor, Randeep Flora,<br />
+              Opposite S.V. Square,<br />
+              New Ranip, Ahmedabad, Gujarat
+            </p>
+            <p class="contact-address-gu">
+              101, પહેલો માળ, રણદીપ ફ્લોરા, એસ વી સ્કવેરની સામે, ન્યૂ રાણીપ, અમદાવાદ
+            </p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Randeep+Flora+Opposite+SV+Square+New+Ranip+Ahmedabad+Gujarat"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary btn-sm"
+              id="google-maps-link"
+            >
+              Open in Google Maps ↗
+            </a>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon-wrap" aria-hidden="true">💬</div>
+            <h3>WhatsApp &amp; Phone</h3>
+            <div class="contact-detail-block">
+              <span class="detail-label">WhatsApp Ordering</span>
+              <a
+                href="https://wa.me/918780861608"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-big-link"
+                id="contact-whatsapp-link"
+              >
+                +91 8780861608
+              </a>
+            </div>
+            <div class="contact-detail-block">
+              <span class="detail-label">Phone Call</span>
+              <a href="tel:+917041297445" class="contact-big-link" id="contact-phone-link">
+                +91 7041297445
+              </a>
+            </div>
+            <div class="contact-btn-pair">
+              <a
+                href="https://wa.me/918780861608"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp btn-sm"
+              >
+                Chat on WhatsApp
+              </a>
+              <a href="tel:+917041297445" class="btn btn-outline btn-sm">
+                Call Now
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon-wrap" aria-hidden="true">📸</div>
+            <h3>Follow on Instagram</h3>
+            <p class="insta-handle-display">કુંભાર_નો_રોટલો</p>
+            <p class="contact-note">
+              Official Instagram handle as printed on the Kumbhar No Rotlo menu card.
+            </p>
+            <div class="contact-btn-pair">
+              <button
+                type="button"
+                class="btn btn-outline btn-sm"
+                id="copy-instagram-btn"
+              >
+                Copy Handle
+              </button>
+              <span class="contact-note">Handle shown as printed on the menu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-logo-frame brand-logo-sm">
+          <img src="assets/images/logo.jpeg" alt="Kumbhar No Rotlo Logo" class="brand-logo-img" />
+        </div>
+        <div>
+          <p class="footer-name">કુંભાર નો રોટલો • Kumbhar No Rotlo</p>
+          <p class="footer-tagline">માટીની મહેક - ધરતીનો સ્વાદ</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#unlimited-thali">₹150 Thali</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#catering">Catering</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-meta">
+        <p>101, First Floor, Randeep Flora, Opposite S.V. Square, New Ranip, Ahmedabad, Gujarat</p>
+        <p>WhatsApp: <a href="https://wa.me/918780861608" target="_blank" rel="noopener noreferrer">8780861608</a> • Phone: <a href="tel:+917041297445">7041297445</a> • Instagram: કુંભાર_નો_રોટલો</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Cart Bar -->
+  <div class="mobile-sticky-cart" id="mobile-sticky-cart" hidden>
+    <div class="mobile-sticky-info">
+      <span id="mobile-sticky-count">0 items</span>
+      <strong id="mobile-sticky-total">₹0</strong>
+    </div>
+    <button type="button" class="btn btn-gold btn-sm" id="mobile-sticky-open-btn">
+      View Order &amp; Checkout →
+    </button>
+  </div>
+
+  <!-- Slide-Over Shopping Cart & Checkout Drawer -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside
+    class="cart-drawer"
+    id="cart-drawer"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cart-drawer-title"
+    aria-hidden="true"
+  >
+    <div class="cart-drawer-header">
+      <div>
+        <h2 id="cart-drawer-title">Your Order • તમારો ઓર્ડર</h2>
+        <p class="cart-subtitle">Kumbhar No Rotlo — WhatsApp Ordering (8780861608)</p>
+      </div>
+      <button type="button" class="icon-close-btn" id="close-cart-btn" aria-label="Close order cart">✕</button>
+    </div>
+
+    <div class="cart-drawer-body" id="cart-drawer-body">
+      <!-- Empty Cart View -->
+      <div class="cart-empty-view" id="cart-empty-view">
+        <div class="cart-empty-icon" aria-hidden="true">🍲</div>
+        <h3>Your cart is empty</h3>
+        <p>Select dishes from our menu or add the ₹150 Unlimited Gujarati Thali to start your WhatsApp order.</p>
+        <div class="cart-empty-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="empty-browse-menu-btn">Browse Menu</button>
+          <button type="button" class="btn btn-gold btn-sm" id="empty-add-thali-btn">+ Add ₹150 Thali</button>
+        </div>
+      </div>
+
+      <!-- Active Cart Items + Checkout -->
+      <div class="cart-active-view" id="cart-active-view" hidden>
+        <div class="cart-items-header">
+          <span>Selected Items (<span id="cart-items-count-label">0</span>)</span>
+          <button type="button" class="text-danger-btn" id="clear-cart-btn">Clear All</button>
+        </div>
+
+        <ul class="cart-items-list" id="cart-items-list">
+          <!-- Cart item rows rendered dynamically -->
+        </ul>
+
+        <div class="cart-summary-card">
+          <div class="summary-row">
+            <span>Items Subtotal</span>
+            <strong id="cart-subtotal-amount">₹0</strong>
+          </div>
+          <p class="summary-note">
+            Order confirmation &amp; availability are confirmed directly by the restaurant on WhatsApp. No online payment required.
+          </p>
+        </div>
+
+        <!-- Checkout Form -->
+        <form class="checkout-form" id="checkout-form" novalidate>
+          <h3 class="checkout-heading">Customer &amp; Order Details</h3>
+
+          <div class="form-field">
+            <label for="customer-name">Full Name (નામ) *</label>
+            <input
+              type="text"
+              id="customer-name"
+              name="customerName"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="customer-phone">Mobile Number (મોબાઇલ નંબર) *</label>
+            <input
+              type="tel"
+              id="customer-phone"
+              name="customerPhone"
+              placeholder="10-digit mobile number"
+              inputmode="numeric"
+              required
+            />
+          </div>
+
+          <div class="form-field">
+            <span class="field-group-label">Order Preference (પસંદગી) *</span>
+            <div class="fulfillment-toggle" role="radiogroup" aria-label="Pickup or Delivery">
+              <label class="fulfillment-option">
+                <input type="radio" name="fulfillment" value="Pickup" checked />
+                <span>🏪 Pickup (Self Collect)</span>
+              </label>
+              <label class="fulfillment-option">
+                <input type="radio" name="fulfillment" value="Delivery" />
+                <span>🛵 Delivery (Subject to Availability)</span>
+              </label>
+            </div>
+            <p class="availability-hint" id="delivery-availability-note" hidden>
+              Note: Home delivery is subject to restaurant availability and confirmation on WhatsApp.
+            </p>
+          </div>
+
+          <div class="form-field" id="delivery-address-field" hidden>
+            <label for="customer-address">Delivery Address (સરનામું) *</label>
+            <textarea
+              id="customer-address"
+              name="customerAddress"
+              rows="2"
+              placeholder="Enter your delivery address"
+            ></textarea>
+          </div>
+
+          <div class="form-field">
+            <label for="order-notes">Special Instructions (Optional)</label>
+            <input
+              type="text"
+              id="order-notes"
+              name="orderNotes"
+              placeholder="e.g., Afternoon / Evening pickup time"
+            />
+          </div>
+
+          <!-- Order Review & Message Preview -->
+          <div class="order-review-box" id="order-review-box">
+            <div class="order-review-header">
+              <strong>Order Review &amp; WhatsApp Preview</strong>
+              <span id="review-total-badge">Total: ₹0</span>
+            </div>
+            <pre class="whatsapp-preview-text" id="whatsapp-preview-text"></pre>
+          </div>
+
+          <p class="form-error-msg" id="checkout-form-error" role="alert" hidden></p>
+
+          <div class="checkout-submit-group">
+            <button type="submit" class="btn btn-whatsapp btn-full btn-lg" id="checkout-whatsapp-submit">
+              💬 Place Order on WhatsApp (8780861608)
+            </button>
+            <button type="button" class="btn btn-outline btn-full btn-sm" id="copy-order-msg-btn">
+              📋 Copy Formatted Order Message
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox-modal" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close-btn" id="lightbox-close-btn" aria-label="Close preview">✕</button>
+      <img src="" alt="" class="lightbox-img" id="lightbox-img" />
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-banner" id="toast-banner" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
