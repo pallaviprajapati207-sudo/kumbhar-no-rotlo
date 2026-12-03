@@ -8,7 +8,7 @@
 export const RESTAURANT_INFO = {
   nameEn: "Kumbhar No Rotlo",
   nameGu: "કુંભાર નો રોટલો",
-  taglineGu: "માટીની મહેક - ધરતીનો સ્વાદ",
+  taglineGu: "માટીની મહેક - ઘરનો સ્વાદ",
   taglineEn: "Fragrance of Clay, Taste of the Earth",
   oilNoteGu: "દરેક વાનગી શુદ્ધ સીંગતેલમાં બનાવવામાં આવે છે.",
   oilNoteEn: "Every dish is prepared in pure groundnut oil.",

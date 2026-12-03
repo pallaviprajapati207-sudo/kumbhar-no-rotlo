@@ -486,10 +486,19 @@ function closeMobileNav() {
   dom.mobileMenuToggle?.setAttribute("aria-expanded", "false");
 }
 
-function openLightbox(src, caption) {
+function openLightbox(src, caption, allowZoom = false) {
   if (!dom.lightboxModal || !dom.lightboxImg || !dom.lightboxCaption) return;
   dom.lightboxImg.src = src;
   dom.lightboxImg.alt = caption || "Kumbhar No Rotlo Photo";
+  dom.lightboxImg.classList.toggle("menu-poster-lightbox-img", allowZoom);
+  dom.lightboxImg.classList.remove("menu-poster-zoomed");
+  dom.lightboxImg.tabIndex = allowZoom ? 0 : -1;
+  dom.lightboxImg.setAttribute("role", allowZoom ? "button" : "img");
+  dom.lightboxImg.setAttribute(
+    "aria-label",
+    allowZoom ? "Zoom in on the original menu" : dom.lightboxImg.alt
+  );
+  dom.lightboxImg.closest(".lightbox-dialog")?.classList.remove("menu-poster-zoomed");
   dom.lightboxCaption.textContent = caption || "";
   dom.lightboxModal.hidden = false;
 }
@@ -497,7 +506,26 @@ function openLightbox(src, caption) {
 function closeLightbox() {
   if (!dom.lightboxModal) return;
   dom.lightboxModal.hidden = true;
-  if (dom.lightboxImg) dom.lightboxImg.src = "";
+  if (dom.lightboxImg) {
+    dom.lightboxImg.src = "";
+    dom.lightboxImg.classList.remove(
+      "menu-poster-lightbox-img",
+      "menu-poster-zoomed"
+    );
+    dom.lightboxImg.closest(".lightbox-dialog")?.classList.remove("menu-poster-zoomed");
+  }
+}
+
+function toggleMenuPosterZoom() {
+  if (!dom.lightboxImg?.classList.contains("menu-poster-lightbox-img")) return;
+  const isZoomed = dom.lightboxImg.classList.toggle("menu-poster-zoomed");
+  dom.lightboxImg
+    .closest(".lightbox-dialog")
+    ?.classList.toggle("menu-poster-zoomed", isZoomed);
+  dom.lightboxImg.setAttribute(
+    "aria-label",
+    isZoomed ? "Zoom out on the original menu" : "Zoom in on the original menu"
+  );
 }
 
 function isValidIndianMobile(raw) {
@@ -605,7 +633,8 @@ function bindEvents() {
     if (lightboxTrigger) {
       openLightbox(
         lightboxTrigger.dataset.lightboxSrc,
-        lightboxTrigger.dataset.lightboxTitle
+        lightboxTrigger.dataset.lightboxTitle,
+        lightboxTrigger.hasAttribute("data-lightbox-zoom")
       );
     }
   });
@@ -668,6 +697,13 @@ function bindEvents() {
   // Lightbox close
   dom.lightboxCloseBtn?.addEventListener("click", closeLightbox);
   dom.lightboxBackdrop?.addEventListener("click", closeLightbox);
+  dom.lightboxImg?.addEventListener("click", toggleMenuPosterZoom);
+  dom.lightboxImg?.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      toggleMenuPosterZoom();
+    }
+  });
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
