@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT) || 4173;
+const SITE_ROOT = path.resolve(process.env.SITE_ROOT || __dirname);
 
 const MIME_TYPES = {
   ".html": "text/html; charset=utf-8",
@@ -21,8 +22,8 @@ const MIME_TYPES = {
 const server = http.createServer((req, res) => {
   const rawPath = decodeURIComponent((req.url || "/").split("?")[0]);
   const cleanRel = rawPath.replace(/^[/\\]+/, "");
-  const filePath = path.resolve(__dirname, cleanRel === "" ? "index.html" : cleanRel);
-  const rel = path.relative(__dirname, filePath);
+  const filePath = path.resolve(SITE_ROOT, cleanRel === "" ? "index.html" : cleanRel);
+  const rel = path.relative(SITE_ROOT, filePath);
 
   if (rel.startsWith("..") || path.isAbsolute(rel)) {
     res.writeHead(403);

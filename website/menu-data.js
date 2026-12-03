@@ -30,8 +30,8 @@ export const UNLIMITED_THALI = {
   nameEn: "₹150 Unlimited Gujarati Thali",
   price: 150,
   category: "thali",
-  posterImage: "assets/images/thali-poster.jpeg",
-  photoImage: "assets/images/clay-thali-overhead.jpeg",
+  posterImage: "/assets/images/thali-poster.jpeg",
+  photoImage: "/assets/images/clay-thali-overhead.jpeg",
   components: [
     { gu: "3 શાક", en: "3 Sabzi (Curries)" },
     { gu: "દાળ - ભાત", en: "Dal - Bhaat" },
@@ -216,28 +216,28 @@ export const MENU_ITEMS = [
 export const GALLERY_PHOTOS = [
   {
     id: "gal-clay-thali",
-    src: "assets/images/clay-thali-overhead.jpeg",
+    src: "/assets/images/clay-thali-overhead.jpeg",
     titleGu: "માટીની થાળીમાં ગુજરાતી ભોજન",
     titleEn: "Gujarati meal served in an earthen thali",
     tag: "Owner photograph",
   },
   {
     id: "gal-gujarati-platter",
-    src: "assets/images/gujarati-thali-platter.jpeg",
+    src: "/assets/images/gujarati-thali-platter.jpeg",
     titleGu: "ગુજરાતી ભોજનની થાળી",
     titleEn: "Gujarati thali",
     tag: "Owner photograph",
   },
   {
     id: "gal-handi-curry",
-    src: "assets/images/clay-handi-curry.jpeg",
+    src: "/assets/images/clay-handi-curry.jpeg",
     titleGu: "માટીના વાસણમાં શાક",
     titleEn: "Sabzi in an earthen pot",
     tag: "Owner photograph",
   },
   {
     id: "gal-pickles",
-    src: "assets/images/pickles-platter.jpeg",
+    src: "/assets/images/pickles-platter.jpeg",
     titleGu: "માટીના વાસણમાં વિવિધ વાનગીઓ",
     titleEn: "Dishes served in earthen bowls",
     tag: "Owner photograph",
